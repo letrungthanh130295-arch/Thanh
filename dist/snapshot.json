@@ -1,6 +1,6 @@
 {
   "mode": "mixed",
-  "capturedAt": "2026-12-08T22:15:16.897Z",
+  "capturedAt": "2026-12-09T07:31:24.539Z",
   "official": {
     "effectiveAt": "2026-11-12T15:00:00+07:00",
     "publishedAt": "2026-11-12T15:00:00+07:00",
@@ -2675,13 +2675,13 @@
   "sources": {
     "platts": {
       "status": "error",
-      "lastAttemptAt": "2026-12-08T22:15:16.897Z",
+      "lastAttemptAt": "2026-12-09T07:31:24.539Z",
       "lastSuccessAt": "2026-11-17T22:55:00.349Z",
       "error": "HTTP 403"
     },
     "forecast": {
       "status": "error",
-      "lastAttemptAt": "2026-12-08T22:15:16.897Z",
+      "lastAttemptAt": "2026-12-09T07:31:24.539Z",
       "lastSuccessAt": "2026-11-17T22:55:00.349Z",
       "error": "HTTP 403"
     },
@@ -2693,8 +2693,8 @@
     },
     "brent": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-08T22:15:16.897Z",
-      "lastSuccessAt": "2026-12-08T22:15:16.897Z",
+      "lastAttemptAt": "2026-12-09T07:31:24.539Z",
+      "lastSuccessAt": "2026-12-09T07:31:24.539Z",
       "error": null
     }
   },
@@ -2703,14 +2703,14 @@
     "hosting": "GitHub Pages",
     "note": "Chợ Giá: mỗi giờ phút 00 qua web; WTI: mỗi giờ phút 05 (UTC+7)"
   },
-  "lastCheckedAt": "2026-12-08T22:15:16.897Z",
+  "lastCheckedAt": "2026-12-09T07:31:24.539Z",
   "brent": {
-    "price": 90.72,
-    "marketTime": "2026-12-08T21:59:30.000Z",
+    "price": 88.54,
+    "marketTime": "2026-12-09T07:20:06.000Z",
     "symbol": "BZ=F",
     "exchange": "NYMEX",
     "currency": "USD",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "sessions": [
       {
         "date": "2026-08-10",
@@ -3215,14 +3215,20 @@
         "price": 89.88999938964844,
         "capturedAt": "2026-12-08T08:03:15.336Z",
         "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/BZ=F?interval=1d&range=3mo"
+      },
+      {
+        "date": "2026-12-08",
+        "price": 90.75,
+        "capturedAt": "2026-12-09T07:31:24.539Z",
+        "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/BZ=F?interval=1d&range=3mo"
       }
     ],
     "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/BZ=F?interval=1d&range=3mo",
-    "capturedAt": "2026-12-08T22:15:16.897Z",
+    "capturedAt": "2026-12-09T07:31:24.539Z",
     "previous": {
-      "date": "2026-12-07",
-      "price": 89.88999938964844,
-      "capturedAt": "2026-12-08T08:03:15.336Z",
+      "date": "2026-12-08",
+      "price": 90.75,
+      "capturedAt": "2026-12-09T07:31:24.539Z",
       "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/BZ=F?interval=1d&range=3mo"
     },
     "isSample": false
