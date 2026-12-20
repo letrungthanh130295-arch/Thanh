@@ -1,6 +1,6 @@
 {
   "mode": "mixed",
-  "capturedAt": "2026-12-19T18:09:36.537Z",
+  "capturedAt": "2026-12-20T01:43:33.858Z",
   "official": {
     "effectiveAt": "2026-11-12T15:00:00+07:00",
     "publishedAt": "2026-11-12T15:00:00+07:00",
@@ -2675,13 +2675,13 @@
   "sources": {
     "platts": {
       "status": "error",
-      "lastAttemptAt": "2026-12-19T18:09:36.537Z",
+      "lastAttemptAt": "2026-12-20T01:43:33.858Z",
       "lastSuccessAt": "2026-11-17T22:55:00.349Z",
       "error": "HTTP 403"
     },
     "forecast": {
       "status": "error",
-      "lastAttemptAt": "2026-12-19T18:09:36.537Z",
+      "lastAttemptAt": "2026-12-20T01:43:33.858Z",
       "lastSuccessAt": "2026-11-17T22:55:00.349Z",
       "error": "HTTP 403"
     },
@@ -2693,8 +2693,8 @@
     },
     "brent": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-19T18:09:36.537Z",
-      "lastSuccessAt": "2026-12-19T18:09:36.537Z",
+      "lastAttemptAt": "2026-12-20T01:43:33.858Z",
+      "lastSuccessAt": "2026-12-20T01:43:33.858Z",
       "error": null
     }
   },
@@ -2703,7 +2703,7 @@
     "hosting": "GitHub Pages",
     "note": "Chợ Giá: mỗi giờ phút 00 qua web; WTI: mỗi giờ phút 05 (UTC+7)"
   },
-  "lastCheckedAt": "2026-12-19T18:09:36.537Z",
+  "lastCheckedAt": "2026-12-20T01:43:33.858Z",
   "brent": {
     "price": 87.8,
     "marketTime": "2026-12-18T21:59:30.000Z",
