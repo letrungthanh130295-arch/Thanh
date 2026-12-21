@@ -1,6 +1,6 @@
 {
   "mode": "mixed",
-  "capturedAt": "2026-12-21T08:33:01.734Z",
+  "capturedAt": "2026-12-21T20:06:10.428Z",
   "official": {
     "effectiveAt": "2026-11-12T15:00:00+07:00",
     "publishedAt": "2026-11-12T15:00:00+07:00",
@@ -2675,13 +2675,13 @@
   "sources": {
     "platts": {
       "status": "error",
-      "lastAttemptAt": "2026-12-21T08:33:01.734Z",
+      "lastAttemptAt": "2026-12-21T20:06:10.428Z",
       "lastSuccessAt": "2026-11-17T22:55:00.349Z",
       "error": "HTTP 403"
     },
     "forecast": {
       "status": "error",
-      "lastAttemptAt": "2026-12-21T08:33:01.734Z",
+      "lastAttemptAt": "2026-12-21T20:06:10.428Z",
       "lastSuccessAt": "2026-11-17T22:55:00.349Z",
       "error": "HTTP 403"
     },
@@ -2693,8 +2693,8 @@
     },
     "brent": {
       "status": "ok",
-      "lastAttemptAt": "2026-12-21T08:33:01.734Z",
-      "lastSuccessAt": "2026-12-21T08:33:01.734Z",
+      "lastAttemptAt": "2026-12-21T20:06:10.428Z",
+      "lastSuccessAt": "2026-12-21T20:06:10.428Z",
       "error": null
     }
   },
@@ -2703,10 +2703,10 @@
     "hosting": "GitHub Pages",
     "note": "Chợ Giá: mỗi giờ phút 00 qua web; WTI: mỗi giờ phút 05 (UTC+7)"
   },
-  "lastCheckedAt": "2026-12-21T08:33:01.734Z",
+  "lastCheckedAt": "2026-12-21T20:06:10.428Z",
   "brent": {
-    "price": 87.62,
-    "marketTime": "2026-12-21T08:22:47.000Z",
+    "price": 88.54,
+    "marketTime": "2026-12-21T19:54:03.000Z",
     "symbol": "BZ=F",
     "exchange": "NYMEX",
     "currency": "USD",
@@ -3272,7 +3272,7 @@
       }
     ],
     "sourceUrl": "https://query2.finance.yahoo.com/v8/finance/chart/BZ=F?interval=1d&range=3mo",
-    "capturedAt": "2026-12-21T08:33:01.734Z",
+    "capturedAt": "2026-12-21T20:06:10.428Z",
     "previous": {
       "date": "2026-12-18",
       "price": 90.0199966430664,
